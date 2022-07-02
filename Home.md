@@ -17,10 +17,6 @@ As a software engineering student at Iowa State, I have needed to set up a MySQL
 ### Relevant licenses (Docker, git, etc.)
 The user must follow the following companys' licenses:
 
-* [Docker end-user license](https://www.docker.com/legal/docker-software-end-user-license-agreement/)
+* [Docker end-user license](References and extra resources)
 
-
-
-# Initial Setup:
-
-If you have not installed git or docker yet, install follow the steps referenced in [Relevant licenses](### Relevant licenses (Docker, git, etc.)
+[[Initial Setup]]
