@@ -14,7 +14,13 @@ As a software engineering student at Iowa State, I have needed to set up a MySQL
 * [Set up git for windows](https://gitforwindows.org/)
 * [Set up git for other OS](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
-### Relevant licenses (Docket, git, etc.)
+### Relevant licenses (Docker, git, etc.)
 The user must follow the following companys' licenses:
 
 * [Docker end-user license](https://www.docker.com/legal/docker-software-end-user-license-agreement/)
+
+
+
+# Initial Setup:
+
+If you have not installed git or docker yet, install follow the steps referenced in [Relevant licenses](### Relevant licenses (Docker, git, etc.)
