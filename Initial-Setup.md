@@ -1,4 +1,3 @@
-
 # Getting Started: <a name="Getting-Started"></a>
 The purpose of this page is to provide a "quick start" enabling users to start developing as quickly as possible.
 
@@ -37,9 +36,8 @@ Clone the repository and obtain a local copy of the project.
 Other options for modifying the MySQL container are specified in the [MySQL docker image documentation](https://hub.docker.com/_/mysql)
 
 <figure>
-<img src="images/docker-compose-example.png" style="width:100%">
-<figcaption align="center" <b> Example Docker image configuration</b>
-</figcaption>
+<img src="images/run-script-output.png" style="width:75%">
+<figcaption align="center"<b>Example Startup Script output</b>></figcaption>
 </figure>
 
 ## Run startup script
