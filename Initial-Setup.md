@@ -12,7 +12,6 @@ Clone the repository and obtain a local copy of the project.
 
 3. In the docker-compose.yml file (at the root level of the project), change the MYSQL_ROOT_PASSWORD parameter to whatever value is desired. If familiar with Docker, this file can be modified to manage all instances created by this project.
 
-The following are valid ports on a Windows machine 
 # Run startup script
 
 1. Open a terminal or bash window into the project location.
