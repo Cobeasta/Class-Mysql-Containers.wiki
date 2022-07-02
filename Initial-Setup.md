@@ -12,7 +12,7 @@ Clone the repository and obtain a local copy of the project.
 1. Move the file config/.env.template into the disabled folder.
 2. Create a copy of the config/.env.template into the config folder. Provide it a relevant name. Modify the basepath to match your OS and whatever path you would like the data stored in. Replace the "projname", and "[projport](https://dev.mysql.com/doc/mysql-port-reference/en/mysql-ports-reference-tables.html#:~:text=Port%203306%20is%20the%20default,such%20as%20mysqldump%20and%20mysqlpump.)" variable values in this new file to match your use case.
 
-# Modify MySQL container config (in docker-compose.yml) to meet project/user needs. 
+# Modify MySQL container config
 * **Change service name:** In the services section of the yml file, change the COMS363-db to a general name for your containers to be names.
 * **Change password:** Under the  COMS363-DB environment, change MYSQL_ROOT_PASSWORD to a different password
 * **Change MYSQL server args:** Change arguments as specified in the command attribute. Other arguments and documentation on argument options are specified in the [MySQL documentation](https://dev.mysql.com/doc/refman/8.0/en/server-options.html)
