@@ -1,6 +1,6 @@
-# Welcome to the Class-Mysql-Containers wiki!
 
-As a software engineering student at Iowa State, I have needed to set up a MySQL server with multiple databases for several classes. This leads to a cluttered, confusing server with many different databases and projects. System tables become obsolete and difficult to work with. 
+# Project Overview
+As a software engineering student at Iowa State, I have needed to set up a MySQL server with multiple databases for several classes. This leads to a cluttered, confusing server with many different databases and projects. System tables become obsolete and difficult to work with.
 
 **The purpose of this project is to provide a quick, easy, completely parameterized method of setting up isolated MySQL servers for quick development/class work**.
 
@@ -17,6 +17,7 @@ As a software engineering student at Iowa State, I have needed to set up a MySQL
 ### Relevant licenses (Docker, git, etc.)
 The user must follow the following companys' licenses:
 
-* [Docker end-user license](References and extra resources)
+* [Docker end-user license](https://www.docker.com/legal/docker-software-end-user-license-agreement/)
 
+### Pages:
 [[Initial Setup]]
